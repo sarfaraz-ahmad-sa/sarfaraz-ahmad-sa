@@ -8,18 +8,21 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24&text=Sarfaraz%20Ahmad&fontSize=52&fontAlignY=36&fontColor=ffffff&desc=Full-Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Team%20Lead&descSize=18&descAlignY=58&animation=fadeIn" alt="Sarfaraz Ahmad — Full-Stack Developer, Backend Engineer and Team Lead" />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=55&lines=I+build+software+that+solves+real+business+problems.;ERP+%7C+CRM+%7C+POS+%7C+SaaS+%7C+Automation;PHP+%7C+Laravel+%7C+SQL+Server+%7C+React+%7C+Flutter;From+architecture+to+production+delivery." alt="Typing animation describing my engineering focus" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=55&lines=I+build+software+that+solves+real+business+problems.;ERP+%7C+CRM+%7C+POS+%7C+SaaS+%7C+Automation;PHP+%7C+Laravel+%7C+SQL+Server+%7C+React+%7C+Flutter;From+architecture+to+production+delivery." alt="Typing animation describing my engineering focus" />
 
 <br />
 
 <a href="https://github.com/sarfaraz-ahmad-sa?tab=followers"><img src="https://img.shields.io/github/followers/sarfaraz-ahmad-sa?label=Followers&style=for-the-badge&logo=github&labelColor=0D1117&color=238636" alt="GitHub followers" /></a>
-<a href="https://komarev.com/ghpvc/?username=sarfaraz-ahmad-sa"><img src="https://komarev.com/ghpvc/?username=sarfaraz-ahmad-sa&label=Profile+views&style=for-the-badge&color=1F6FEB" alt="Profile views" /></a>
+<a href="https://github.com/sarfaraz-ahmad-sa"><img src="https://komarev.com/ghpvc/?username=sarfaraz-ahmad-sa&label=Profile+views&style=for-the-badge&color=1F6FEB" alt="Profile views" /></a>
+<a href="mailto:sarfaraza19990@gmail.com?subject=Opportunity%20for%20Sarfaraz%20Ahmad"><img src="https://img.shields.io/badge/Open_to-Senior_Roles-2EA043?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Open to senior full-stack, backend and lead roles" /></a>
 <a href="https://www.linkedin.com/in/sarfaraz-ahmad-511a46238"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 <a href="mailto:sarfaraza19990@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
 <br /><br />
 
 **📍 Karachi, Pakistan** &nbsp; • &nbsp; **Open to Senior Full-Stack / Backend / Development Lead roles**
+
+<sub><a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories">Public repositories</a> &nbsp;•&nbsp; <a href="./docs">Portfolio site source</a></sub>
 
 </div>
 
@@ -111,6 +114,16 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 > 🔒 Some enterprise projects are client-owned or private. I can share architectural approaches and discuss my contributions without exposing proprietary code or production data.
 
+### 📦 Featured public repositories
+
+| Repository | Focus | Stack |
+| :-- | :-- | :-- |
+| [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Report and operations tooling for repeatable data workflows | TypeScript |
+| [**jinntv**](https://github.com/sarfaraz-ahmad-sa/jinntv) | Cross-platform application for JinnTV | Dart · Flutter |
+| [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link application | HTML · JavaScript |
+
+<sub>Public repositories sample only part of my work — most enterprise delivery lives in private client repositories.</sub>
+
 ### 🔄 From idea to production
 
 ```mermaid
@@ -129,16 +142,16 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/sarfaraz-ahmad-sa"><img height="170" src="https://github-readme-stats.vercel.app/api?username=sarfaraz-ahmad-sa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Sarfaraz Ahmad GitHub profile statistics" /></a>
-<a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarfaraz-ahmad-sa&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Languages in public GitHub repositories" /></a>
+<a href="https://github.com/sarfaraz-ahmad-sa"><img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sarfaraz-ahmad-sa&theme=tokyonight&hide_border=true" alt="Contribution overview: public commits, pull requests and repositories for sarfaraz-ahmad-sa" /></a>
+
+<br />
+
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sarfaraz-ahmad-sa&theme=tokyonight&hide_border=true" alt="Languages across public repositories" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sarfaraz-ahmad-sa&theme=tokyonight&hide_border=true" alt="Most used languages in public commits" />
 
 <br />
 
 <img width="75%" src="https://streak-stats.demolab.com?user=sarfaraz-ahmad-sa&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<br />
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=sarfaraz-ahmad-sa&theme=tokyo-night&hide_border=true&area=true" alt="GitHub public contribution activity" />
 
 <sub>These widgets use third-party services. Public GitHub statistics do not represent all private/client work.</sub>
 
