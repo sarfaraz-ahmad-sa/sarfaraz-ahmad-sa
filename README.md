@@ -120,9 +120,12 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 | Repository | Focus | Stack |
 | :-- | :-- | :-- |
-| [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Report and operations tooling for repeatable data workflows | TypeScript |
+| [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Open-source toolkit that turns a reporting estate into structured, machine-readable knowledge for analysis and AI assistants | TypeScript · MCP |
 | [**jinntv**](https://github.com/sarfaraz-ahmad-sa/jinntv) | Cross-platform application for JinnTV | Dart · Flutter |
-| [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link application | HTML · JavaScript |
+| [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link application | Dart · Flutter |
+| [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Source of my live portfolio site | HTML · CSS · JavaScript |
+
+<a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories"><b>→ Browse all public repositories</b></a>
 
 <sub>Public repositories sample only part of my work — most enterprise delivery lives in private client repositories.</sub>
 
