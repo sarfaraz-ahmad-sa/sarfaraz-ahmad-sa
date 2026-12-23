@@ -25,7 +25,7 @@
 
 <a href="https://github.com/sarfaraz-ahmad-sa/OpenReportOps"><img src="https://img.shields.io/badge/🚀_Flagship_Open_Source-OpenReportOps-2EA043?style=for-the-badge&labelColor=0D1117" alt="OpenReportOps — flagship open-source project" /></a>
 
-<sub><a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories">Public repositories</a> &nbsp;•&nbsp; <a href="https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/">Portfolio</a> &nbsp;•&nbsp; <a href="./docs">Portfolio site source</a></sub>
+<sub><a href="https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/Sarfaraz_Ahmad_CV_2026.pdf">📄 Download CV (PDF)</a> &nbsp;•&nbsp; <a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories">Public repositories</a> &nbsp;•&nbsp; <a href="https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/">Portfolio</a> &nbsp;•&nbsp; <a href="./docs">Portfolio site source</a></sub>
 
 </div>
 
