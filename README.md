@@ -206,8 +206,6 @@ Open to discussing **senior engineering opportunities, enterprise applications, 
 
 <br /><br />
 
-**“I build software that makes complex business operations simpler.”**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=gradient&customColorList=12,20,24" alt="Decorative footer" />
+<img width="100%" src="assets/footer.svg" alt="Sarfaraz Ahmad — PHP, Laravel, SQL Server, Flutter, AI/MCP and OpenReportOps" />
 
 </div>
