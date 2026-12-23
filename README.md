@@ -8,7 +8,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24&text=Sarfaraz%20Ahmad&fontSize=52&fontAlignY=36&fontColor=ffffff&desc=Full-Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Team%20Lead&descSize=18&descAlignY=58&animation=fadeIn" alt="Sarfaraz Ahmad — Full-Stack Developer, Backend Engineer and Team Lead" />
+<img width="100%" src="assets/banner.svg" alt="Sarfaraz Ahmad — Full-Stack Developer, PHP & Laravel Backend, SQL Server, Flutter and AI/MCP tooling" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=900&height=55&lines=Full-Stack+Developer+%7C+PHP+%26+Laravel+Backend+Engineer;SQL+Server+%7C+MySQL+%7C+APIs+%7C+Automation;ERP+%7C+CRM+%7C+POS+%7C+SaaS+%7C+Flutter;Open+source%3A+OpenReportOps+%7C+AI%2FMCP+tooling" alt="Typing animation describing my engineering focus" />
 
