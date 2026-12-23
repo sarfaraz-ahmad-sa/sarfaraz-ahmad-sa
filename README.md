@@ -66,30 +66,27 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 ### ⚡ Toolbox
 
-**Languages & frameworks**
+**Backend & languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel,typescript,nodejs,react,js,python,dotnet,flutter,dart,html,css&perline=12" alt="PHP, Laravel, TypeScript, Node.js, React, JavaScript, Python, .NET, Flutter, Dart, HTML, CSS" />
-</p>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-**Databases & services**
+**Databases & data**
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,supabase,firebase&perline=10" alt="MySQL, Supabase and Firebase" />
-&nbsp;
-<img src="https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge" alt="Microsoft SQL Server" />
-</p>
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**APIs & integrations**
+
+![REST APIs](https://img.shields.io/badge/REST_APIs-0F172A?style=for-the-badge) ![Webhooks](https://img.shields.io/badge/Webhooks-334155?style=for-the-badge) ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white) ![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+
+**AI & developer tooling**
+
+![Model Context Protocol](https://img.shields.io/badge/Model_Context_Protocol-6D28D9?style=for-the-badge) ![AI-assisted Development](https://img.shields.io/badge/AI--assisted_Development-0EA5E9?style=for-the-badge) ![CLI Tooling](https://img.shields.io/badge/CLI_Tooling-1E293B?style=for-the-badge) ![Technical Documentation](https://img.shields.io/badge/Technical_Documentation-475569?style=for-the-badge)
 
 **Tools & platforms**
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel&perline=10" alt="Git, GitHub, Postman and Vercel" />
-&nbsp;
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-**Additional experience:** CodeIgniter · Yii · jQuery · Shopify · WooCommerce · Microsoft Dynamics · Perfex CRM · JSON/XML APIs · Windows Server · CI/CD · Model Context Protocol (MCP) · AI-assisted development
-
+**Additional experience:** CodeIgniter · Yii · jQuery · Microsoft Dynamics · Perfex CRM · Crystal Reports · JSON/XML APIs · CI/CD · AI-assisted development
 ---
 
 ### 🏗️ Engineering specializations
