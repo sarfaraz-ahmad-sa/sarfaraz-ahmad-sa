@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img" aria-label="Sarfaraz Ahmad — PHP, Laravel, SQL Server, Flutter, AI/MCP and OpenReportOps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#0a1230"/>
+      <stop offset="100%" stop-color="#111a3a"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#7dd3fc"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <clipPath id="round">
+      <rect width="1280" height="170" rx="24"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes drift { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-12px, 8px); } }
+    .drift { animation: drift 14s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#round)">
+    <rect width="1280" height="170" fill="url(#bg)"/>
+    <g class="drift">
+      <circle cx="140" cy="140" r="190" fill="url(#glowBlue)" filter="url(#blur)"/>
+      <circle cx="1140" cy="20" r="190" fill="url(#glowViolet)" filter="url(#blur)"/>
+    </g>
+
+    <!-- subtle grid -->
+    <g opacity="0.5">
+      <path d="M0 42H1280M0 84H1280M0 126H1280" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+      <path d="M80 0V170M240 0V170M400 0V170M560 0V170M720 0V170M880 0V170M1040 0V170M1200 0V170" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </g>
+
+    <!-- faint code glyphs -->
+    <text x="38" y="128" font-family="Consolas, Menlo, monospace" font-size="120" font-weight="700" fill="#ffffff" fill-opacity="0.035">{ }</text>
+    <text x="1110" y="128" font-family="Consolas, Menlo, monospace" font-size="120" font-weight="700" fill="#ffffff" fill-opacity="0.035">&lt;/&gt;</text>
+
+    <!-- top accent line -->
+    <rect x="0" y="0" width="1280" height="4" fill="url(#accent)"/>
+
+    <!-- centered quote -->
+    <text x="640" y="76" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="url(#textGrad)">“I build software that makes complex business operations simpler.”</text>
+    <text x="640" y="110" text-anchor="middle" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#9fb0c9" letter-spacing="0.6">PHP · Laravel · SQL Server · Flutter · AI/MCP · OpenReportOps</text>
+
+    <!-- bottom meta -->
+    <text x="640" y="147" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#64748b" letter-spacing="1.2">SARFARAZ AHMAD · KARACHI, PAKISTAN · UTC+5 · © 2026</text>
+
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="169" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+</svg>
