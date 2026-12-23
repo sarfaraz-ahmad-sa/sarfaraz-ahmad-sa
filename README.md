@@ -16,13 +16,12 @@
 
 <a href="https://github.com/sarfaraz-ahmad-sa?tab=followers"><img src="https://img.shields.io/github/followers/sarfaraz-ahmad-sa?label=Followers&style=for-the-badge&logo=github&labelColor=0D1117&color=238636" alt="GitHub followers" /></a>
 <a href="https://github.com/sarfaraz-ahmad-sa"><img src="https://komarev.com/ghpvc/?username=sarfaraz-ahmad-sa&label=Profile+views&style=for-the-badge&color=1F6FEB" alt="Profile views" /></a>
-<a href="mailto:sarfaraza19990@gmail.com?subject=Opportunity%20for%20Sarfaraz%20Ahmad"><img src="https://img.shields.io/badge/Open_to-Remote_Roles-2EA043?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Open to remote full-stack, PHP/Laravel backend, SQL and technical lead roles" /></a>
 <a href="https://www.linkedin.com/in/sarfaraz-ahmad-511a46238"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 <a href="mailto:sarfaraza19990@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
 <br /><br />
 
-**📍 Karachi, Pakistan (UTC+5)** &nbsp; • &nbsp; **Open to Remote Full-Stack / PHP–Laravel Backend / SQL / Technical Lead roles**
+**📍 Karachi, Pakistan (UTC+5)** &nbsp; • &nbsp; **PHP · Laravel · SQL Server · Flutter · AI/MCP**
 
 <a href="https://github.com/sarfaraz-ahmad-sa/OpenReportOps"><img src="https://img.shields.io/badge/🚀_Flagship_Open_Source-OpenReportOps-2EA043?style=for-the-badge&labelColor=0D1117" alt="OpenReportOps — flagship open-source project" /></a>
 
