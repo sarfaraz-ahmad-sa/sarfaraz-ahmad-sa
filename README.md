@@ -10,21 +10,23 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=12,20,24&text=Sarfaraz%20Ahmad&fontSize=52&fontAlignY=36&fontColor=ffffff&desc=Full-Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20Team%20Lead&descSize=18&descAlignY=58&animation=fadeIn" alt="Sarfaraz Ahmad — Full-Stack Developer, Backend Engineer and Team Lead" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=850&height=55&lines=I+build+software+that+solves+real+business+problems.;ERP+%7C+CRM+%7C+POS+%7C+SaaS+%7C+Automation;PHP+%7C+Laravel+%7C+SQL+Server+%7C+React+%7C+Flutter;From+architecture+to+production+delivery." alt="Typing animation describing my engineering focus" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=900&height=55&lines=Full-Stack+Developer+%7C+PHP+%26+Laravel+Backend+Engineer;SQL+Server+%7C+MySQL+%7C+APIs+%7C+Automation;ERP+%7C+CRM+%7C+POS+%7C+SaaS+%7C+Flutter;Open+source%3A+OpenReportOps+%7C+AI%2FMCP+tooling" alt="Typing animation describing my engineering focus" />
 
 <br />
 
 <a href="https://github.com/sarfaraz-ahmad-sa?tab=followers"><img src="https://img.shields.io/github/followers/sarfaraz-ahmad-sa?label=Followers&style=for-the-badge&logo=github&labelColor=0D1117&color=238636" alt="GitHub followers" /></a>
 <a href="https://github.com/sarfaraz-ahmad-sa"><img src="https://komarev.com/ghpvc/?username=sarfaraz-ahmad-sa&label=Profile+views&style=for-the-badge&color=1F6FEB" alt="Profile views" /></a>
-<a href="mailto:sarfaraza19990@gmail.com?subject=Opportunity%20for%20Sarfaraz%20Ahmad"><img src="https://img.shields.io/badge/Open_to-Senior_Roles-2EA043?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Open to senior full-stack, backend and lead roles" /></a>
+<a href="mailto:sarfaraza19990@gmail.com?subject=Opportunity%20for%20Sarfaraz%20Ahmad"><img src="https://img.shields.io/badge/Open_to-Remote_Roles-2EA043?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="Open to remote full-stack, PHP/Laravel backend, SQL and technical lead roles" /></a>
 <a href="https://www.linkedin.com/in/sarfaraz-ahmad-511a46238"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" /></a>
 <a href="mailto:sarfaraza19990@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email" /></a>
 
 <br /><br />
 
-**📍 Karachi, Pakistan** &nbsp; • &nbsp; **Open to Senior Full-Stack / Backend / Development Lead roles**
+**📍 Karachi, Pakistan (UTC+5)** &nbsp; • &nbsp; **Open to Remote Full-Stack / PHP–Laravel Backend / SQL / Technical Lead roles**
 
-<sub><a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories">Public repositories</a> &nbsp;•&nbsp; <a href="./docs">Portfolio site source</a></sub>
+<a href="https://github.com/sarfaraz-ahmad-sa/OpenReportOps"><img src="https://img.shields.io/badge/🚀_Flagship_Open_Source-OpenReportOps-2EA043?style=for-the-badge&labelColor=0D1117" alt="OpenReportOps — flagship open-source project" /></a>
+
+<sub><a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories">Public repositories</a> &nbsp;•&nbsp; <a href="https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/">Portfolio</a> &nbsp;•&nbsp; <a href="./docs">Portfolio site source</a></sub>
 
 </div>
 
@@ -46,7 +48,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 - REST APIs and system integrations
 - Multi-tenant SaaS and business workflows
 - Flutter applications for Android and iOS
-- Reporting, synchronization and automation
+- Reporting, synchronization, AI/MCP tooling and automation
 
 </td>
 <td width="50%" valign="top">
@@ -68,7 +70,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 **Languages & frameworks**
 
 <p>
-<img src="https://skillicons.dev/icons?i=php,laravel,react,js,python,dotnet,flutter,dart,html,css&perline=10" alt="PHP, Laravel, React, JavaScript, Python, .NET, Flutter, Dart, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=php,laravel,typescript,nodejs,react,js,python,dotnet,flutter,dart,html,css&perline=12" alt="PHP, Laravel, TypeScript, Node.js, React, JavaScript, Python, .NET, Flutter, Dart, HTML, CSS" />
 </p>
 
 **Databases & services**
@@ -87,7 +89,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-**Additional experience:** CodeIgniter · Yii · jQuery · Shopify · WooCommerce · Microsoft Dynamics · Perfex CRM · JSON/XML APIs · Windows Server · CI/CD
+**Additional experience:** CodeIgniter · Yii · jQuery · Shopify · WooCommerce · Microsoft Dynamics · Perfex CRM · JSON/XML APIs · Windows Server · CI/CD · Model Context Protocol (MCP) · AI-assisted development
 
 ---
 
@@ -107,6 +109,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 | Product / initiative | What it demonstrates | Technology |
 | :-- | :-- | :-- |
+| [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Open-source toolkit that normalizes report definitions and SQL dependencies into structured knowledge, with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · SQL · MCP · Vitest |
 | **Enterprise ERP & POS** | Multi-branch sales, inventory, dispatch, accounts and integrations | PHP · Laravel · SQL Server · APIs |
 | **School Management SaaS** | Multi-school workflows, role-based access, dashboards and reporting | Flutter Web · Supabase · Firebase |
 | **JinnTV** | Cross-platform application and analytics integration | Flutter · Dart · APIs |
@@ -120,10 +123,10 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 | Repository | Focus | Stack |
 | :-- | :-- | :-- |
-| [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Open-source toolkit that turns a reporting estate into structured, machine-readable knowledge for analysis and AI assistants | TypeScript · MCP |
-| [**jinntv**](https://github.com/sarfaraz-ahmad-sa/jinntv) | Cross-platform application for JinnTV | Dart · Flutter |
-| [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link application | Dart · Flutter |
-| [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Source of my live portfolio site | HTML · CSS · JavaScript |
+| [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Flagship open-source toolkit that turns a reporting estate into structured, machine-readable knowledge with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · MCP · SQL |
+| [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link ERP admin application | Dart · Flutter · WebView |
+| [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Source of my live developer portfolio site | HTML · CSS · JavaScript |
+| **jinntv** | Cross-platform JinnTV video streaming application (private repository) | Dart · Flutter · Firebase |
 
 <a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories"><b>→ Browse all public repositories</b></a>
 
@@ -186,10 +189,11 @@ flowchart LR
 
 ### 🎯 Current interests
 
+- Building **AI/MCP developer tooling** and open-source tools for real engineering workflows.
 - Improving **ERP/CRM reliability and performance** at scale.
 - Building **multi-tenant SaaS** with thoughtful permissions and maintainable architecture.
 - Automating repeatable **database, reporting and deployment workflows**.
-- Exploring **private/local AI** to support software teams.
+- Using **AI-assisted development** responsibly — with tests, code review and verification.
 
 ### 🤝 Let's build something useful
 
