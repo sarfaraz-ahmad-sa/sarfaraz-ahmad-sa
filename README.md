@@ -121,6 +121,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 | :-- | :-- | :-- |
 | [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Flagship open-source toolkit that turns a reporting estate into structured, machine-readable knowledge with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · MCP · SQL |
 | [**sql-server-health-kit**](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) | Read-only T-SQL scripts to check SQL Server health daily — backups, blocking, slow queries, missing indexes, fragmentation and waits | T-SQL · SQL Server · DBA |
+| [**env-doctor**](https://github.com/sarfaraz-ahmad-sa/env-doctor) | Zero-dependency PHP CLI that checks a Laravel `.env` for production mistakes before deploy | PHP · Laravel · CLI · Security |
 | [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link ERP admin application | Dart · Flutter · WebView |
 | [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Source of my live developer portfolio site | HTML · CSS · JavaScript |
 | **jinntv** | Cross-platform JinnTV video streaming application (private repository) | Dart · Flutter · Firebase |
