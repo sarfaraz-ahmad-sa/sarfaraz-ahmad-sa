@@ -120,6 +120,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 | Repository | Focus | Stack |
 | :-- | :-- | :-- |
 | [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Flagship open-source toolkit that turns a reporting estate into structured, machine-readable knowledge with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · MCP · SQL |
+| [**sql-server-health-kit**](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) | Read-only T-SQL scripts to check SQL Server health daily — backups, blocking, slow queries, missing indexes, fragmentation and waits | T-SQL · SQL Server · DBA |
 | [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link ERP admin application | Dart · Flutter · WebView |
 | [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Source of my live developer portfolio site | HTML · CSS · JavaScript |
 | **jinntv** | Cross-platform JinnTV video streaming application (private repository) | Dart · Flutter · Firebase |
@@ -189,6 +190,7 @@ flowchart LR
 - Improving **ERP/CRM reliability and performance** at scale.
 - Building **multi-tenant SaaS** with thoughtful permissions and maintainable architecture.
 - Automating repeatable **database, reporting and deployment workflows**.
+- Sharing practical **SQL Server health and performance scripts** in the open-source [sql-server-health-kit](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit).
 - Using **AI-assisted development** responsibly — with tests, code review and verification.
 
 ### 🤝 Let's build something useful
