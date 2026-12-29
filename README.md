@@ -122,13 +122,33 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 | [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Flagship open-source toolkit that turns a reporting estate into structured, machine-readable knowledge with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · MCP · SQL |
 | [**sql-server-health-kit**](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) | Read-only T-SQL scripts to check SQL Server health daily — backups, blocking, slow queries, missing indexes, fragmentation and waits | T-SQL · SQL Server · DBA |
 | [**env-doctor**](https://github.com/sarfaraz-ahmad-sa/env-doctor) | Zero-dependency PHP CLI that checks a Laravel `.env` for production mistakes before deploy | PHP · Laravel · CLI · Security |
+| [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Live developer portfolio — Obsidian Aurora theme, project cards and a downloadable CV | HTML · CSS · JavaScript |
 | [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link ERP admin application | Dart · Flutter · WebView |
-| [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Source of my live developer portfolio site | HTML · CSS · JavaScript |
 | **jinntv** | Cross-platform JinnTV video streaming application (private repository) | Dart · Flutter · Firebase |
 
 <a href="https://github.com/sarfaraz-ahmad-sa?tab=repositories"><b>→ Browse all public repositories</b></a>
 
 <sub>Public repositories sample only part of my work — most enterprise delivery lives in private client repositories.</sub>
+
+### 🧰 Free tools for everyday work
+
+Small, private, offline-first browser tools — no signup, no uploads, no tracking. Everything runs locally in your browser.
+
+| Tool | What it does | Try it |
+| :-- | :-- | :-- |
+| **SEEF Invoice** | Professional invoice generator with logo, tax, discount, 9 currencies and A4 PDF export | [Live](https://sarfaraz-ahmad-sa.github.io/seefinvoice/) · [Source](https://github.com/sarfaraz-ahmad-sa/seefinvoice) |
+| **SEEF QR** | Custom QR codes for links, WhatsApp, Wi-Fi, email and text — colours, logo, PNG + SVG | [Live](https://sarfaraz-ahmad-sa.github.io/seefqr/) · [Source](https://github.com/sarfaraz-ahmad-sa/seefqr) |
+| **SEEF Compress** | Image compressor and converter — shrink JPG, PNG and WebP to a target KB | [Live](https://sarfaraz-ahmad-sa.github.io/seefcompress/) · [Source](https://github.com/sarfaraz-ahmad-sa/seefcompress) |
+| **SEEF Icons** | 66 hand-crafted line icons on one calm 20×20 grid — copy SVG/JSX, preview options | [Live](https://sarfaraz-ahmad-sa.github.io/seeficons/) · [Source](https://github.com/sarfaraz-ahmad-sa/seeficons) |
+| **CraneQuote** | Crane and machinery rental quotation generator with rates, tax, margin and PDF | [Live](https://sarfaraz-ahmad-sa.github.io/cranequote/) · [Source](https://github.com/sarfaraz-ahmad-sa/cranequote) |
+| **GymSlip** | Gym fee slip and receipt generator — single-file, works offline | [Live](https://sarfaraz-ahmad-sa.github.io/gymslip/) · [Source](https://github.com/sarfaraz-ahmad-sa/gymslip) |
+| **SEEF Ops CRM** | Machinery sales CRM on Dolibarr 24 — leads, pipeline, quotations, HR and payroll | [Source](https://github.com/sarfaraz-ahmad-sa/seefops-crm) |
+
+### 🎮 Interactive 3D portfolio
+
+Prefer driving to scrolling? Explore my projects in **Vice Karachi** — a Three.js 3D garage with a sunset boulevard, palm trees, neon skyline, traffic and project pads you drive into.
+
+<a href="https://sarfaraz-ahmad-sa.github.io/SarfarazAhmad/drive.html"><img src="https://img.shields.io/badge/🚗_Drive_the_3D_Garage-Vice_Karachi-FF2D95?style=for-the-badge&labelColor=0D1117" alt="Open the Vice Karachi 3D driving portfolio" /></a>
 
 ### 🔄 From idea to production
 
@@ -192,6 +212,7 @@ flowchart LR
 - Building **multi-tenant SaaS** with thoughtful permissions and maintainable architecture.
 - Automating repeatable **database, reporting and deployment workflows**.
 - Sharing practical **SQL Server health and performance scripts** in the open-source [sql-server-health-kit](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit).
+- Building **free, private, offline browser tools** for freelancers and small businesses — [SEEF Invoice, SEEF QR, SEEF Compress and more](https://github.com/sarfaraz-ahmad-sa?tab=repositories&q=seef).
 - Using **AI-assisted development** responsibly — with tests, code review and verification.
 
 ### 🤝 Let's build something useful
