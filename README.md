@@ -121,6 +121,8 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 | :-- | :-- | :-- |
 | [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Flagship open-source toolkit that turns a reporting estate into structured, machine-readable knowledge with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · MCP · SQL |
 | [**sql-server-health-kit**](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) | Read-only T-SQL scripts to check SQL Server health daily — backups, blocking, slow queries, missing indexes, fragmentation and waits | T-SQL · SQL Server · DBA |
+| [**mysql-health-kit**](https://github.com/sarfaraz-ahmad-sa/mysql-health-kit) | Read-only SQL scripts to check MySQL and MariaDB health daily — connections, slow query digests, full scans, unused indexes, buffer pool, waits and replication | MySQL · MariaDB · DBA |
+| [**laravel-production-checklist**](https://github.com/sarfaraz-ahmad-sa/laravel-production-checklist) | Practical pre-release checklist and deploy guides for Laravel apps — environment, security, performance, migrations, queues, backups, monitoring and rollback | Laravel · DevOps · PHP |
 | [**env-doctor**](https://github.com/sarfaraz-ahmad-sa/env-doctor) | Zero-dependency PHP CLI that checks a Laravel `.env` for production mistakes before deploy | PHP · Laravel · CLI · Security |
 | [**SarfarazAhmad**](https://github.com/sarfaraz-ahmad-sa/SarfarazAhmad) | Live developer portfolio — Obsidian Aurora theme, project cards and a downloadable CV | HTML · CSS · JavaScript |
 | [**cartzlink**](https://github.com/sarfaraz-ahmad-sa/cartzlink) | Embeddable Cartz Link ERP admin application | Dart · Flutter · WebView |
@@ -211,7 +213,8 @@ flowchart LR
 - Improving **ERP/CRM reliability and performance** at scale.
 - Building **multi-tenant SaaS** with thoughtful permissions and maintainable architecture.
 - Automating repeatable **database, reporting and deployment workflows**.
-- Sharing practical **SQL Server health and performance scripts** in the open-source [sql-server-health-kit](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit).
+- Sharing practical **database health scripts** in [sql-server-health-kit](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) (SQL Server) and [mysql-health-kit](https://github.com/sarfaraz-ahmad-sa/mysql-health-kit) (MySQL/MariaDB).
+- Helping Laravel teams ship safely with the open [laravel-production-checklist](https://github.com/sarfaraz-ahmad-sa/laravel-production-checklist).
 - Building **free, private, offline browser tools** for freelancers and small businesses — [SEEF Invoice, SEEF QR, SEEF Compress and more](https://github.com/sarfaraz-ahmad-sa?tab=repositories&q=seef).
 - Using **AI-assisted development** responsibly — with tests, code review and verification.
 
