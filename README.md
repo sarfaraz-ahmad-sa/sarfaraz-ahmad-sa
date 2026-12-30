@@ -136,6 +136,8 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 Small, private, offline-first browser tools — no signup, no uploads, no tracking. Everything runs locally in your browser.
 
+<a href="https://sarfaraz-ahmad-sa.github.io/seef-tools/"><img src="https://img.shields.io/badge/🧰_Open_the_SEEF_Tools_hub-seef--tools-0F766E?style=for-the-badge&labelColor=0D1117" alt="Open the SEEF Tools hub" /></a>
+
 | Tool | What it does | Try it |
 | :-- | :-- | :-- |
 | **SEEF Invoice** | Professional invoice generator with logo, tax, discount, 9 currencies and A4 PDF export | [Live](https://sarfaraz-ahmad-sa.github.io/seefinvoice/) · [Source](https://github.com/sarfaraz-ahmad-sa/seefinvoice) |
