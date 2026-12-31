@@ -119,6 +119,7 @@ My focus is **enterprise software**: ERP, CRM, POS, inventory, finance, multi-br
 
 | Repository | Focus | Stack |
 | :-- | :-- | :-- |
+| [**mcp-db-inspector**](https://github.com/sarfaraz-ahmad-sa/mcp-db-inspector) | Read-only MCP server that lets AI assistants (Claude, Copilot, Cursor) inspect SQL Server, MySQL and PostgreSQL schemas — six tools, no arbitrary SQL, metadata only | TypeScript · MCP · SQL Server · MySQL · PostgreSQL |
 | [**OpenReportOps**](https://github.com/sarfaraz-ahmad-sa/OpenReportOps) | Flagship open-source toolkit that turns a reporting estate into structured, machine-readable knowledge with validation, CLI and an MCP server for AI assistants | TypeScript · Node.js · MCP · SQL |
 | [**sql-server-health-kit**](https://github.com/sarfaraz-ahmad-sa/sql-server-health-kit) | Read-only T-SQL scripts to check SQL Server health daily — backups, blocking, slow queries, missing indexes, fragmentation and waits | T-SQL · SQL Server · DBA |
 | [**mysql-health-kit**](https://github.com/sarfaraz-ahmad-sa/mysql-health-kit) | Read-only SQL scripts to check MySQL and MariaDB health daily — connections, slow query digests, full scans, unused indexes, buffer pool, waits and replication | MySQL · MariaDB · DBA |
